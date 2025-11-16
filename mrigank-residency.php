@@ -1,0 +1,300 @@
+<?php include("include/head.php");
+ include("include/header.php");?>
+
+    <main class="main-root">
+        <div id="dsn-scrollbar">
+
+        <header class="header-page over-hidden p-relative h-100-v dsn-header-animation">
+                <div class="bg-container dsn-hero-parallax-img p-absolute top-0 w-100 h-100" data-dsn-ajax="img" data-overlay="5" style="transform: translate(0px, 0px);">
+                    <img class="cover-bg-img" src="assets/img/project-banner/meigank.jpg" alt="" srcset="assets/img/project-banner/meigank.jpg 1800w, assets/img/project-banner/meigank.jpg 768w">
+                </div>
+                <div class="dsn-container dsn-left-container h-100 d-flex flex-column justify-content-end dsn-z-index-2 p-relative">
+                    <div class="content-hero  p-relative ">
+                        <div class="d-grid grid-lg-2 d-grid-no-space">
+                            <div class="item-info background-section pl-30 pr-30 pt-20 pb-20 ">
+                                <!-- <p class="subtitle p-relative line-shap  line-shap-after">
+                                    <span class="pl-10 pr-10 background-main dsn-load-animate">Launching 2016
+                                        </span>
+                                </p> -->
+                                <h1 class="title-block title-block2  dsn-load-animate text-uppercase">Mrigank Residency </h1>
+                            </div>
+
+                            <!-- <div class="item-info background-section pl-30 pr-30 pt-20 pb-20 ">
+                                <p class="sm-title-block">Indore-Ujjain 4 Lane to Proposed MR 12</p>
+                            </div> -->
+
+                            <div class="item-info background-section v-light pl-30 pr-30 pt-20 pb-20 d-flex flex-column justify-content-center ">
+                                <a href="https://www.sosinternational.in/sosdoc.PDF" target="_blank" class="text-link pdfview d-flex align-item-center">
+                                    <span class="text text-uppercase d-flex align-item-center ">Project Layout</span>
+                                    <span class="icon d-flex align-item-center justify-content-center">
+                                        <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 512.002 512.002" style="enable-background:new 0 0 512.002 512.002;" xml:space="preserve">
+                                            <g>
+                                                <g>
+                                                    <path d="M388.425,241.951L151.609,5.79c-7.759-7.733-20.321-7.72-28.067,0.04c-7.74,7.759-7.72,20.328,0.04,28.067l222.72,222.105
+        L123.574,478.106c-7.759,7.74-7.779,20.301-0.04,28.061c3.883,3.89,8.97,5.835,14.057,5.835c5.074,0,10.141-1.932,14.017-5.795
+        l236.817-236.155c3.737-3.718,5.834-8.778,5.834-14.05S392.156,245.676,388.425,241.951z"></path>
+                                                </g>
+                                            </g>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </header>
+            <div class="wrapper">
+
+                <div class="about-project border-bottom section-padding">
+                    <div class="container">
+                        <div class="d-grid grid-1-half grid-md-1">
+                            <div class="box-text">
+                                <!-- <div class="mb-30 p-relative">
+                                    <h5 class="sub-heading mb-15 pb-15">Bloom Office interior </h5>
+                                    <h2 class="section-title text-uppercase">Mrigank Residency</h2>
+                                </div> -->
+
+                                <p class="sm-title-block custom-sm-title-block">Indore-Ujjain 4 Lane to Proposed MR 12</p>
+                            <p class="sm-title-block custom-sm-title-block"> 1 BHK : 620 sqft 626 sqft </p>
+                            <p class="sm-title-block custom-sm-title-block">2 BHK : 950 sqft 1019 sqft</p>
+                            <p class="sm-title-block custom-sm-title-block">Mrigank Residency present Economic & Luxury 1 & 2 bhk Residential Flat “An Opportunity of living in LUXURY keep you connected to the entire Modern city” by Triveni Construction.</p>
+                            </div>
+
+                            <div class="list-info-project border-left pl-30 h-100">
+                                <ul>
+                            
+                                    <li>
+                                        <h5 class="sm-title-block mb-5">LOCATION:</h5>
+                                        <span>Opposite Aurobindo Hospital</span>
+                                    </li>
+                                    
+                                    <li>
+                                        <h5 class="sm-title-block mb-30">1 BHK: </h5>
+                                        <span class="custom-sqft">620 sqft</span>    &nbsp; &nbsp; <span class="custom-sqft">626 sqft</span> 
+                                    </li>
+                                    <li>
+                                        <h5 class="sm-title-block mb-30">2 BHK: </h5>
+                                        <span class="custom-sqft">950 sqft</span>    &nbsp; &nbsp; <span class="custom-sqft">1019 sqft</span> 
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+               
+
+
+                <div class="about-project border-bottom section-padding background-section">
+                    <div class="container">
+                        
+                        <div class=" col-md-12">
+                              <div class="mb-30 p-relative">
+                                    <h5 class="sub-heading mb-15 pb-15">Location Advantage </h5>
+                                    <!-- <h2 class="section-title text-uppercase">interior visualization</h2> -->
+                                </div>
+                       <div class="d-grid grid-sm-2 d-grid-no-space mt-30 ">
+                                    <ul class="lest-icon">
+                                        <li>3 minutes drive from IT Hub, Medical Hub & sports complex at super corridor.</li>
+                                        <li>3 minutes Drive from ISBT Bus Stand.</li>
+                                        <li>5 minutes from Proposed Super Bypass (250 feet)</li>
+                                        <li>5 minutes away from Shishukunj  International school</li>
+                                        <li>5 minutes away from prestige University</li>
+                                      
+                                    </ul>
+
+                                    <ul class="lest-icon">
+                                        <li>2 minutes away from Aurobindo Hospital.</li>
+                                        <li>1 minutes away from Indore Ujjain 4 Lane.</li>
+                                        <li>5 minutes drive from Vijay Nagar.</li>
+                                        <li>5 minutes drive from palia Railway Station.</li>
+                                     
+                                    </ul>
+                                </div>
+                    </div>
+                 </div>
+                </div>
+
+                
+                <div class="about-project border-bottom section-padding">
+                    <div class="container">
+                    
+                              <div class="mb-30 p-relative">
+                                    <h5 class="sub-heading mb-15 pb-15">Amenities </h5>
+                                    <!-- <h2 class="section-title text-uppercase">interior visualization</h2> -->
+                                </div>
+                       <div class="d-grid grid-sm-4 d-grid-no-space mt-30 ">
+                                    <ul class="lest-icon">
+                                        <li>Tested ISI Mark Steel </li>
+                                        <li>ISI Mark Cement</li>
+                                        <li>2 X 2 Vitrified Tiles</li>
+                                        <li>18 X 12 Tiles Bathroom</li>
+                                        
+                                        
+                                    </ul>
+
+                                    <ul class="lest-icon">
+                                        <!-- <li>Best location</li> -->
+                                        <li>Grey night Kitchen Platform</li>
+                                        <li>Submersible Bore well</li>
+                                        <li>Branded Bath Fitting</li>
+                                        <li>Grey Knight Door Frame</li>
+                                       
+                                       
+                                    </ul>
+                                    <ul class="lest-icon">
+                                       <li>Two Lift</li>
+                                        <li>Parking</li>
+                                        <li>Plastic Paint</li>
+                                        <li>CCTV Camera</li>
+                                     
+                                    </ul>
+                                    <ul class="lest-icon">
+                                     
+                                        <li>ISI Marked Electric Fitting</li>
+                                        <li>Waterproof Exterior Paint</li>
+                                        <li>Flesh Door with Laminates</li>
+                                        <li>Two Stayer</li>
+                                    
+                                        
+                                    </ul>
+                                  
+                                </div>
+                    </div>
+                 
+                </div>
+
+                <div class="info-project pt-60 pb-60 background-section">
+                    <div class="container">
+                    <h5 class="sub-heading mb-30 pb-15">Pricing </h5>
+                                    <!-- <h2 class="section-title text-uppercase mb-50">Farm Land</h2> -->
+                        <div class="d-grid grid-md-4 grid-sm-2" style="border: 1px solid #fff; padding: 20px;">
+                        <div class="item">
+                                <h4 class="sm-title-block text-transform-upper mb-10">	</h4>
+                                <br>
+                                <p>1 BHK</p>
+                                <p>2 BHK</p>
+                            </div>
+                            <div class="item">
+                                <h4 class="sm-title-block text-transform-upper mb-10">	Rate</h4>
+                                <p>	2691/-</p>
+                                <p>	2691/-</p>
+                            </div>
+
+                            <div class="item">
+                                <h4 class="sm-title-block text-transform-upper mb-10">Electricity</h4>
+                                <p>	50000</p>
+                                <p>	50000</p>
+                            </div>
+
+                            <div class="item">
+                                <h4 class="sm-title-block text-transform-upper mb-10" >Maintenance</h4>
+                                <p>1.5</p>
+                                <p>1.5</p>
+                            </div>
+
+                            <div class="item">
+                                <h4 class="sm-title-block text-transform-upper mb-10" style="white-space: nowrap;">Prime Location charges</h4>
+                                <p>Yes</p>
+                                <p>Yes</p>
+                            </div>
+                            <div class="item">
+                                <h4 class="sm-title-block text-transform-upper mb-10" style="white-space: nowrap;">Plot Size (Sq. Ft.)</h4>
+                                <p>	620 & 626</p>
+                                <p> 950 & 1019</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container my-5">
+    <div class="row">
+    <div class="col-md-6">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.4251994680644!2d75.89282767400991!3d22.749596426462475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3963033e880c1dc5%3A0x7ac245ab0e8598a2!2sSOS%20Infrabulls%20International%20Pvt.%20Ltd!5e0!3m2!1sen!2sin!4v1683106812685!5m2!1sen!2sin" width="550" height="450" style="border:5px solid #b19777 ; border-radius:1px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="col-md-6 custom-col-contact">
+    <h4>Enquiry Now for your dream project </h4>
+
+  <form  class="form w-100 mt-50" method="post" action="contact_data.php"
+                           >
+                            <div class="messages"></div>
+                            <div class="input__wrap controls row">
+                                <div class="col-md-6 form-group">
+                                    <div class="entry-box">
+                                        <input id="form_name" type="text" name="name" placeholder="Name"
+                                            required="required" data-error="name is required.">
+                                    </div>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+
+                                <div class="col-md-6 form-group">
+                                    <div class="entry-box">
+                                        <input id="form_email" type="email" name="email" placeholder="Email"
+                                            required="required" data-error="Valid email is required.">
+                                    </div>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="col-md-6 form-group">
+                                    <div class="entry-box">
+                                        <input id="form_email" type="number" name="number" placeholder="Mobile Number"
+                                            required="required" data-error="Valid email is required.">
+                                    </div>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="col-md-6 form-group">
+                                    <div class="entry-box">
+                                        <input  type="text" name="project_name" value="Mrigank Residency" placeholder="" >
+                                    </div>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+                                <div class="col-md-12 form-group">
+                                    <div class="entry-box">
+                                        <textarea id="form_message" class="form-control" name="message"
+                                            placeholder="Message" required="required"
+                                            data-error="Please,leave us a message."></textarea>
+                                    </div>
+                                    <div class="help-block with-errors"></div>
+                                </div>
+
+                                <div class="col-md-12 text-center">
+                                    <div class="image-zoom w-auto d-inline-block move-circle inner-btn v-dark-head"
+                                        data-dsn="parallax">
+                                        <input type="submit" value="Submit" class="dsn-btn v-dark text-uppercase enquirybtn">
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+    </div>
+    </div>
+</div>
+                <!-- <div class="section-margin has-popup over-hidden p-relative">
+                    <div class="dsn-container">
+                        <div class="d-grid grid-md-3  over-hidden">
+                            <a href="assets/img/project/project2/2.jpg" class="p-relative over-hidden h-v-60 d-flex">
+                                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                                    data-dsn-src="assets/img/project/project2/2-sm.jpg"
+                                    data-dsn-srcset="assets/img/project/project2/2.jpg 1800w,assets/img/project/project2/2-sm.jpg 768w"
+                                    alt="" class="cover-bg-img">
+                            </a>
+                            <a href="assets/img/project/project2/3.jpg" class="p-relative over-hidden h-v-60 d-flex">
+                                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                                    data-dsn-src="assets/img/project/project2/3-sm.jpg"
+                                    data-dsn-srcset="assets/img/project/project2/3.jpg 1800w,assets/img/project/project2/3-sm.jpg 768w"
+                                    alt="" class="cover-bg-img">
+                            </a>
+                            <a href="assets/img/project/project2/4.jpg" class="p-relative over-hidden h-v-60 d-flex">
+                                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                                    data-dsn-src="assets/img/project/project2/4-sm.jpg"
+                                    data-dsn-srcset="assets/img/project/project2/4.jpg 1800w,assets/img/project/project2/4-sm.jpg 768w"
+                                    alt="" class="cover-bg-img">
+                            </a>
+                        </div>
+                    </div>
+                </div> -->
+
+         
+
+             
+            <?php include("include/footer.php");?>
